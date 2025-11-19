@@ -9,7 +9,7 @@ import traceback
 from mcp.server import FastMCP
 from mcp.types import TextContent
 
-from .write_zhihu import ZhuHuPoster
+from write_zhihu import ZhuHuPoster
 
 # 配置日志
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(name)s - %(levelname)s - %(message)s')
